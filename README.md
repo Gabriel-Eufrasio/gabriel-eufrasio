@@ -1,9 +1,4 @@
-<h1>Tentando aprender algo de TI</h1>
-<em></em><h2>Um dia um bom programador<h2><em>
-<div align="center">
-  
-    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNjN4dDRrZDNtNTFoeGRwcnd3NnhuOHJwYXRraGNnNDBhNjF3aHhkciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/hxxak9QnT7cFa/giphy.gif" width="400">
-</div>
-
+# Seja bem-vindo ao meu perfil, me chamo Gabriel e um dia serei um bom programador
+   ![til](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGt6YzYwMDVuNGdmdTFodGt0MzljcGcyMmNyYWo1YjFqY2F0a3h0MSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RDnBOLf1rwsIo/giphy.gif)
     
 
