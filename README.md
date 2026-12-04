@@ -1,6 +1,6 @@
 # Seja bem-vindo ao meu perfil 👋! me chamo João Gabriel 
 
-<img align="center" src="https://github.com/VariableBee/VariableBee/assets/77739311/4e9f41af-6b57-49a7-b15a-74322e96b4d7" alt="Imagem">
+<img align="center" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3dncHVhdHJjaW1yYnNkYjkxenByOGJieDU4MnUzMmttdGdodG02bSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vtZGW1MQ3TX5tQOkvT/giphy.gif" alt="Imagem">
 
 
 
